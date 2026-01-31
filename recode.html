@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"></html>
+<head> <title> التسجيل </title>
+      <!-- لربط بين الملفات jave ,css الخارجي -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>    
+    <div class="logo-container">
+    <img src="سنابل .jpg" alt="لوجو سنابل" class="jpg">
+    <b>مؤسسة سنابل التعليمية</b>
+</div>
+        <nav> <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن المبادرة</a></li>
+                <li><a href="register">سجل الآن</a></li></ul> </nav> </header>
+    <section id="register" class="form-section">
+        <form id="regForm">
+            <div class="input-group">
+        <h2>سجل  في مؤسسة سنابل التعليمية </h2>
+        <p>املأ البيانات التالية لنتواصل معك بخصوص الفرص المتاحة</p>
+    </div> <div class="input-group">
+                <label><i class="fas fa-user"></i> الاسم الكامل:</label>
+                <input type="text" id="username" required placeholder="أدخل اسمك الرباعي">  </div>
+<div class="input-group">
+    <label for="user_email" > البريد الإلكتروني  </label><br>
+    <input type ="email" name="user_email" id="user_email" placeholder="Baraa@gmail.com"required> </div>
+            <div class="input-group">
+                <label><i class="fas fa-university"></i> اسم الجامعة:</label>
+                <input type="text" id="university" required placeholder="مثال :جامعة الأقصى "> </div>
+            <div class="input-group">
+                <label><i class="fas fa-calendar-alt"></i> السنة الدراسية:</label>
+                <select id="year" required>
+                    <option value="" disabled selected>اختر السنة</option>
+                    <option value="1">السنة الأولى</option>
+                    <option value="2">السنة الثانية</option>
+                    <option value="3">السنة الثالثة</option>
+                    <option value="4">السنة الرابعة</option>
+                    <option value="5+">سنة خامسة فأكثر</option>
+                    <option value="graduated">خريج</option> </select>
+            </div><div class="input-group">
+                <label><i class="fas fa-phone"></i> رقم التواصل (WhatsApp):</label>
+                <input type="tel" id="phone" required placeholder="059987654">  </div>
+            <div class="input-group">
+            <fieldset>
+            <label> المنطقة </label>
+            <select name="coontry">
+                <option> جنوب غزة  </option>
+                <option>شمال غزة  </option>
+                <option> وسط غزة  </option>
+            </select><br><br>
+            </fieldset>
+            <fieldset>
+            <label>تاريخ الميلاد </label>
+            <input type="date" name="date"><br><br>
+            <label> ارسال ملف أعمالك </label>
+            <input type="file" name="attachmant "><br>
+            <label>الفرص المهتم بتعلمها </label><br>
+            <input type="checkbox" name="interest[]" value=" كتابة المحتوى "> كتابة المحتوى <br>
+            <input type="checkbox" name="interest[]" value="التصميم"> التصميم <br>
+            <input type="checkbox" name="interest[]" value="البرمجة ">  البرمجة <br>
+            <input type="checkbox" name="interest[]" value="التسويق ">  التسويق <br>
+            <input type="checkbox" name="interest[]" value="التداول والأسواق المالية ">  التداول والأسواق المالية <br></div>
+            <div class="input-group">
+                <label>لماذا تم التواصل معنا </label><br>
+                <textarea  rows="6" cols="12" placeholder="ادخل رسالتك هنا " > </textarea>
+                </div>
+                <div class="buttons-group">
+                    <button type="submit" class="btn-action btn-send" onclick="alert('تم تسجيل البيانات بنجاح')">
+                        <i class="fas fa-paper-plane"></i> ارسال البيانات
+                    </button>
+                    
+                    <button type="reset" class="btn-action btn-delete" onclick="confirm('هل أنت متأكد من رغبتك في حذف البيانات؟')">
+                        <i class="fas fa-trash-alt"></i> حذف البيانات
+                    </button>
+                </div>
+         </form> 
+ </section>
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column about">
+            <div class="footer-logo">مؤسسة سنابل التعليمية</div>
+            <p>مبادرة مجتمعية تهدف لتمكين الطلاب والخريجين بعد الحرب من خلال ربطهم بفرص العمل والتعليم الرقمي.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>  </div> </div>
+        <div class="footer-column">
+            <h3>روابط سريعة</h3>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن المبادرة</a></li>
+                <li><a href="recode.html">سجل معنا</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>تواصل معنا</h3>
+            <p><i class="fas fa-map-marker-alt"></i> فلسطين - غزة</p>
+            <p><i class="fas fa-phone"></i> 05948475775</p>
+            <p><i class="fas fa-envelope"></i> baraa2005@gmail.com</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>النشرة البريدية</h3>
+            <p> اشترك ليصلك جديد الفرص التدريبية </p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="بريدك الإلكتروني">
+                <button type="submit">اشترك</button>
+            </form>
+  </div></div>
+    <div class="footer-bottom">
+        <p>© 2026 مؤسسة سنابل التعليمية - جميع الحقوق محفوظة</p>
+    </div></footer>
+</body>
